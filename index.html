@@ -294,6 +294,10 @@
     outline: none;
     border-color: var(--green-dim);
   }
+  .device-select:focus-visible {
+    outline: 2px solid var(--green);
+    outline-offset: 2px;
+  }
 
   .device-select:disabled {
     opacity: 0.4;
@@ -984,10 +988,10 @@
           </svg>
           Webcam
         </button>
-        <select class="device-select" id="cameraSelect" onchange="onDeviceSelected('camera')">
+        <select class="device-select" id="cameraSelect" aria-label="Camera" onchange="onDeviceSelected('camera')">
           <option value="">Default camera</option>
         </select>
-        <select class="device-select" id="pipShapeSelect" onchange="onPipShapeChanged()">
+        <select class="device-select" id="pipShapeSelect" aria-label="Webcam shape" onchange="onPipShapeChanged()">
           <option value="rectangle">Rectangle</option>
           <option value="square">Square</option>
           <option value="circle">Circle</option>
@@ -1009,13 +1013,13 @@
           </svg>
           Mic
         </button>
-        <select class="device-select" id="micSelect" onchange="onDeviceSelected('mic')">
+        <select class="device-select" id="micSelect" aria-label="Microphone" onchange="onDeviceSelected('mic')">
           <option value="">Default microphone</option>
         </select>
       </div>
       <div class="source-group">
         <span class="control-label">Quality</span>
-        <select class="device-select" id="qualitySelect" onchange="onQualityChanged()">
+        <select class="device-select" id="qualitySelect" aria-label="Recording quality" onchange="onQualityChanged()">
           <option value="800000">Smaller file</option>
           <option value="1200000" selected>Balanced</option>
           <option value="2500000">Best quality</option>

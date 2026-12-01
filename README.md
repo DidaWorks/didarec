@@ -80,6 +80,13 @@ New to DidaRec? Read the [plain-language guide](https://didaworks.org/didarec/gu
 
 MIT — see [LICENSE](LICENSE).
 
+The DidaWorks, DidaRec and DidaCommons names and the owl mark are not covered by the MIT License.
+
+### Credits
+
+- **Roboto** (Regular, Bold), Copyright 2011 The Roboto Project Authors, SIL Open Font License 1.1: [`fonts/OFL-Roboto.txt`](fonts/OFL-Roboto.txt)
+- **Roboto Slab** (SemiBold), Copyright Google, Apache License 2.0: [`fonts/LICENSE-RobotoSlab-Apache-2.0.txt`](fonts/LICENSE-RobotoSlab-Apache-2.0.txt)
+
 ## Part of DidaWorks
 
 DidaRec is part of the DidaWorks productivity suite.
